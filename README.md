@@ -1,5 +1,9 @@
 # PlanWire Planning Search Example
 
+[What a postcode filter can miss in UK planning data](./postcode-filters.md)
+
+Reproduce the postcode check on 211,505 stored records in Python and see how to handle applications without a usable postcode in a CRM. No API key is needed for the calculation.
+
 ## Python and Postman
 
 Python 3.10+ needs no dependencies. Set `PLANWIRE_API_KEY` in your local/server
